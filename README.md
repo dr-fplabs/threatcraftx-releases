@@ -36,7 +36,8 @@ certificate is self-signed at first, so expect a browser warning; replace
 
 The first build downloads the Python and Nginx base images and Python
 packages, so the server needs internet access (or a registry mirror) during
-installation. Once running, ThreatCraftX makes no outbound connections.
+installation. Once running, ThreatCraftX makes no outbound connections, except
+to your own mail server if you switch on email notifications.
 
 Sign in at `https://<your-server>/admin/` and enrol an authenticator app
 when prompted. The **Setup** page then shows step-by-step instructions for
